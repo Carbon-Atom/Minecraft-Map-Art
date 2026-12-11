@@ -10,6 +10,7 @@
 | Sponge Schematic Specification / SpongePowered | [规范仓库](https://github.com/SpongePowered/Schematic-Specification)，本次查看规范提交 `8e6be2d`（完整固定链接和文件路径见 [`DOMAIN.md`](DOMAIN.md)） | 核对的提交根目录未发现 LICENSE 文件；许可状态未知 | 只读核对 v1/v2/v3 字段、版本差异和格式约定；没有复制规范正文或实现代码。 |
 | MapartCraft / rebane2001 | [仓库](https://github.com/rebane2001/mapartcraft)，固定提交 `0f24df5` | GPL-3.0（固定提交根目录 LICENSE） | 只读检查版本表、每方块的版本适用字段和 `tools/addMinecraftVersion.py` 的更新规则，用来比较“版本间继承需检查”的思路；没有复制代码或数据。 |
 | MCPixelArt | [网站](https://mcpixelart.com) | 页面未查到可明确复用的开源许可证 | 仅浏览公开页面了解地图画工具的用户功能方向；本项目自行实现方块/支撑方块选择，不复制代码、图像或数据。 |
+| 中文 Minecraft Wiki（界面视觉参考） | [主页](https://zh.minecraft.wiki/)；公开 Vector/site 样式 | 仅作视觉研究，不复用其代码、图像、Logo 或皮肤素材 | 参考页面分区、信息色、灰阶层次，以及物品栏的明暗压边；本项目独立实现配色、边框、阴影和交互效果。 |
 
 ## 直接软件依赖
 

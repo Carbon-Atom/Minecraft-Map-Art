@@ -30,7 +30,6 @@ import {
 import { downloadBytes } from "./exporters/nbt";
 import { exportLitematic, exportSpongeSchematic } from "./exporters/structures";
 import { buildMapArtStructure, countStructureMaterials } from "./exporters/map-art";
-import packageInfo from "../package.json";
 
 const TILE_SIZE = 128;
 const MAX_TILES = 8;
@@ -115,12 +114,13 @@ export default function App() {
   const [showFirstUseNotice, setShowFirstUseNotice] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
   const [showGuide, setShowGuide] = useState(false);
+  const [showBlockPicker, setShowBlockPicker] = useState(false);
   const [dragging, setDragging] = useState(false);
   const [showTileGrid, setShowTileGrid] = useState(true);
   const [showPixelGrid, setShowPixelGrid] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
-  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [theme, setTheme] = useState<"dark" | "light">("light");
   const paletteData = getPaletteData(selectedVersion);
   const paletteColors = useMemo(
     () => getPaletteColors(paletteData).filter(
@@ -141,6 +141,16 @@ export default function App() {
       left.mapColorId - right.mapColorId,
     );
   }, [paletteData]);
+  const filteredBlockGroups = useMemo(() => {
+    const search = blockSearch.trim().toLocaleLowerCase();
+    if (!search) return blockGroups;
+    return blockGroups.filter((group) =>
+      group.color!.name.toLocaleLowerCase().includes(search) ||
+      group.blocks.some((block) =>
+        `${block.name} ${block.id}`.toLocaleLowerCase().includes(search),
+      ),
+    );
+  }, [blockGroups, blockSearch]);
   const supportBlocks = useMemo(
     () => paletteData.blocks.filter(
       (block) => !block.gravity && !block.transparent && !block.requiresSupport,
@@ -174,7 +184,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (!showFirstUseNotice && !showAbout && !showGuide) return;
+    if (!showFirstUseNotice && !showAbout && !showGuide && !showBlockPicker) return;
     const dialog = disclosureDialogRef.current;
     if (!dialog) return;
 
@@ -220,7 +230,7 @@ export default function App() {
       document.removeEventListener("keydown", onKeyDown);
       previouslyFocused?.focus();
     };
-  }, [showAbout, showFirstUseNotice, showGuide]);
+  }, [showAbout, showFirstUseNotice, showGuide, showBlockPicker]);
 
   useEffect(() => {
     if (!image || !originalCanvas.current) return;
@@ -608,7 +618,7 @@ export default function App() {
         <div className="brand">
           <div className="brand-mark" aria-hidden="true">▦</div>
           <div>
-            <p className="eyebrow">JAVA 地图画生成器</p>
+            <p className="eyebrow">Minecraft Java · 地图画</p>
             <h1>Minecraft Map Art</h1>
           </div>
         </div>
@@ -618,7 +628,7 @@ export default function App() {
             使用说明
           </button>
           <button className="small-button" type="button" onClick={() => setShowAbout(true)}>
-            关于与免责声明
+            关于
           </button>
           <button
             className="icon-button"
@@ -634,8 +644,8 @@ export default function App() {
       <section className="notice-banner" aria-label="项目说明">
         <span className="notice-icon" aria-hidden="true">!</span>
         <p>
-          <strong>非官方 · AI 辅助生成 · 使用风险自负</strong>
-          <span>可搜索选择正式 Java 版本；颜色范围按历史资料筛选，方块和版本兼容仍待实测。</span>
+          <strong>非官方玩家工具</strong>
+          <span>图片只在本地处理。</span>
         </p>
       </section>
 
@@ -643,7 +653,6 @@ export default function App() {
         <aside className="control-panel">
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">01</span>
               <div><h2>导入图片</h2><p>图片不会离开你的设备</p></div>
             </div>
             <label
@@ -682,7 +691,6 @@ export default function App() {
 
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">02</span>
               <div><h2>画布尺寸</h2><p>每张地图为 128 × 128 像素</p></div>
             </div>
             <div className="dimension-row">
@@ -735,7 +743,6 @@ export default function App() {
 
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">03</span>
               <div><h2>图像调整</h2><p>调整后再匹配地图色</p></div>
             </div>
             <Slider label="亮度" value={adjustment.brightness} min={-100} max={100}
@@ -756,7 +763,6 @@ export default function App() {
 
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">04</span>
               <div><h2>颜色匹配</h2><p>使用候选调色板，不代表可用方块</p></div>
             </div>
             <label className="full-label">颜色匹配方式
@@ -794,7 +800,6 @@ export default function App() {
 
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">05</span>
               <div><h2>模式与抖动</h2><p>可切换平面或阶梯结构</p></div>
             </div>
             <label className="full-label">生成模式
@@ -840,7 +845,6 @@ export default function App() {
 
           <section className="panel-section">
             <div className="section-heading">
-              <span className="step-number">06</span>
               <div><h2>方块与材料</h2><p>可为每种地图颜色选择用料</p></div>
             </div>
             <div className="unavailable-card">
@@ -854,49 +858,16 @@ export default function App() {
                 )}
               </select>
             </label>
-            <label className="full-label">筛选方块
-              <input className="block-search" type="search" value={blockSearch}
-                onChange={(event) => setBlockSearch(event.target.value)}
-                placeholder="输入方块名或 ID" />
-            </label>
-            <details className="block-picker">
-              <summary>选择地图颜色对应方块（{blockGroups.length} 种颜色）</summary>
-              <button className="small-button block-reset" type="button"
-                onClick={() => setBlockSelections(getDefaultBlockSelections(paletteData.blocks))}>
-                恢复默认方块
-              </button>
-              <div className="block-picker-list">
-                {blockGroups.filter((group) => {
-                  const search = blockSearch.trim().toLocaleLowerCase();
-                  return !search || group.blocks.some((block) =>
-                    `${block.name} ${block.id}`.toLocaleLowerCase().includes(search),
-                  );
-                }).map((group) => (
-                  <label className="block-choice" key={group.mapColorId}>
-                    <span className="block-color-swatch"
-                      style={{ backgroundColor: `rgb(${group.color!.baseRGB.join(",")})` }}
-                      aria-hidden="true" />
-                    <span className="block-choice-label">
-                      <strong>{group.color!.name}</strong>
-                      <small>{group.color!.baseRGB.join(", ")}</small>
-                    </span>
-                    <select aria-label={`${group.color!.name} 使用的方块`}
-                      value={blockSelections[group.mapColorId] ?? ""}
-                      onChange={(event) => setBlockSelections((current) => ({
-                        ...current,
-                        [group.mapColorId]: event.target.value,
-                      }))}>
-                      <option value="">不使用</option>
-                      {group.blocks.map((block) => (
-                        <option key={block.id} value={block.id}>
-                          {block.name}{block.gravity ? " · 重力" : ""}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                ))}
+            <div className="block-picker-launch">
+              <div>
+                <strong>地图颜色方块</strong>
+                <span>{Object.values(blockSelections).filter(Boolean).length} 种颜色已选择方块</span>
               </div>
-            </details>
+              <button className="small-button" type="button"
+                onClick={() => setShowBlockPicker(true)}>
+                选择方块
+              </button>
+            </div>
             <div className="material-summary" aria-live="polite">
               <div className="material-heading">
                 <strong>材料清单</strong>
@@ -937,7 +908,7 @@ export default function App() {
                   onClick={() => void downloadStructure("schem")}>Sponge .schem</button>
               </div>
               {exporting && <p role="status" aria-live="polite">正在生成并压缩结构文件，请稍候…</p>}
-              <p>可下载 Litematic 与 Sponge v3。重力方块下方会添加所选支撑方块，普通方块下方不填充。结构导入与地图成像尚未由目标程序验证，请先在备份后的测试世界检查。</p>
+              <p>Litematic 和 Sponge v3 都能导出。重力方块下会加支撑；导入前记得备份。</p>
             </div>
           </section>
 
@@ -953,7 +924,7 @@ export default function App() {
               <button className="primary-button cancel-button" type="button" onClick={cancelProcess}>取消处理</button>
             ) : (
               <button className="primary-button" type="button" onClick={() => void runProcess()}>
-                <span aria-hidden="true">✦</span>{processed ? "重新生成预览" : "生成地图预览"}
+                {processed ? "重新生成" : "生成"}
               </button>
             )}
           </div>
@@ -962,7 +933,7 @@ export default function App() {
         <section className="preview-panel">
           <div className="preview-heading">
             <div>
-              <p className="eyebrow">实时工作区</p>
+              <p className="eyebrow">生成结果</p>
               <h2>预览画布</h2>
             </div>
             <div className="preview-tools">
@@ -982,8 +953,8 @@ export default function App() {
           >
             <div className="empty-state" hidden={Boolean(processed)}>
               <div className="empty-art" aria-hidden="true"><span>▧</span><i>+</i><span>▦</span></div>
-              <h3>{image ? "准备好开始调色" : "你的地图画将在这里呈现"}</h3>
-              <p>{image ? "选择参数后生成预览。透明区域将显示为棋盘格。" : "先上传图片，或直接将图片粘贴到页面。"}</p>
+              <h3>{image ? "可以生成了" : "传张图试试"}</h3>
+              <p>{image ? "调好参数，点生成。透明区域会显示成棋盘格。" : "上传、拖进来，或者粘贴图片都行。"}</p>
               <span className="empty-hint">滚轮缩放 · 拖动平移</span>
             </div>
             <div
@@ -1033,7 +1004,7 @@ export default function App() {
         <span>本工具与 Mojang Studios / Microsoft 无隶属或授权关系。</span>
       </footer>
 
-      {(showFirstUseNotice || showAbout || showGuide) && (
+      {(showFirstUseNotice || showAbout || showGuide || showBlockPicker) && (
         <div className="disclosure-backdrop">
           <section
             ref={disclosureDialogRef}
@@ -1045,19 +1016,20 @@ export default function App() {
           >
             <header className="disclosure-header">
               <div>
-                <p className="eyebrow">{showAbout ? "项目说明" : showGuide ? "新手指南" : "首次使用提醒"}</p>
+                <p className="eyebrow">{showBlockPicker ? "方块与颜色" : showAbout ? "项目说明" : showGuide ? "新手指南" : "首次使用提醒"}</p>
                 <h2 id="disclosure-title">
-                  {showAbout ? "关于与免责声明" : showGuide ? "地图画生成器使用说明" : "使用前请留意"}
+                  {showBlockPicker ? "选择地图颜色方块" : showAbout ? "关于" : showGuide ? "使用说明" : "使用前"}
                 </h2>
               </div>
               <button
                 className="icon-button"
                 type="button"
-                aria-label={showAbout ? "关闭关于与免责声明" : showGuide ? "关闭使用说明" : "关闭首次使用提醒"}
+                aria-label={showBlockPicker ? "关闭方块选择" : showAbout ? "关闭关于" : showGuide ? "关闭使用说明" : "关闭首次使用提醒"}
                 onClick={() => {
                   setShowAbout(false);
                   setShowGuide(false);
                   setShowFirstUseNotice(false);
+                  setShowBlockPicker(false);
                 }}
               >
                 ×
@@ -1066,13 +1038,13 @@ export default function App() {
 
             {showGuide ? (
               <div className="disclosure-content user-guide">
-                <p>如果你第一次制作地图画，建议先按下面的“快速开始”操作。大多数设置保持默认即可，生成结果先看右侧预览，再决定是否下载。</p>
+                <p>第一次用的话，先保持默认设置。看过预览再决定要不要导出。</p>
                 <h3>快速开始</h3>
                 <ol>
                   <li>点击左侧图片框选择图片，也可以把图片拖进去或粘贴。图片只在本机浏览器处理。</li>
                   <li>选择地图尺寸。1 张地图是 128 × 128 格；横向或纵向增加地图数量，会按相同方向扩大画布。</li>
-                  <li>初次使用保留默认选项，点击“生成地图预览”。生成后右侧显示地图色效果，下面显示原图对照。</li>
-                  <li>满意后在左侧“方块与材料”查看用料，可导出 CSV 清单；需要结构文件时选择 Litematic 或 Sponge 文件。结构文件尚未在目标程序中实测。</li>
+                  <li>保留默认选项，点“生成”。右侧看结果，下面能对比原图。</li>
+                  <li>左侧能看材料、导出 CSV；要结构文件就选 Litematic 或 Sponge。没在游戏里实测过。</li>
                   <li>把文件导入游戏或相关工具前，先备份存档，并在可丢弃的测试世界检查方向、方块和实际地图效果。</li>
                 </ol>
                 <h3>尺寸和图片怎么摆放</h3>
@@ -1105,40 +1077,88 @@ export default function App() {
                   <li><strong>.litematic：</strong>供 Litematica 等工具使用的结构文件。</li>
                   <li><strong>Sponge .schem：</strong>供支持 Sponge v3 的结构工具使用。不同游戏版本、模组或工具支持情况可能不同。</li>
                 </ul>
-                <p>更多准确性、版本数据、隐私和免责声明请查看“关于与免责声明”。</p>
+                <p>更多细节见 GitHub 上的项目文档。</p>
                 <button className="primary-button" type="button" onClick={() => setShowGuide(false)}>
                   返回工具
+                </button>
+              </div>
+            ) : showBlockPicker ? (
+              <div className="disclosure-content block-picker-content">
+                <div className="block-modal-toolbar">
+                  <label className="block-modal-search">
+                    <span>搜索颜色或方块</span>
+                    <input className="block-search" type="search" autoFocus value={blockSearch}
+                      onChange={(event) => setBlockSearch(event.target.value)}
+                      placeholder="输入颜色名、方块名或 ID" />
+                  </label>
+                  <button className="small-button" type="button"
+                    onClick={() => setBlockSelections(getDefaultBlockSelections(paletteData.blocks))}>
+                    恢复默认
+                  </button>
+                </div>
+                <p className="block-modal-hint">点选一种方块作为该颜色的材料；选“不使用”可排除这个颜色。</p>
+                <div className="block-picker-list block-modal-list">
+                  {filteredBlockGroups.map((group) => (
+                    <section className="block-choice" key={group.mapColorId}>
+                      <div className="block-color-info">
+                        <span className="block-color-swatch"
+                          style={{ backgroundColor: `rgb(${group.color!.baseRGB.join(",")})` }}
+                          aria-hidden="true" />
+                        <span>
+                          <strong>{group.color!.name}</strong>
+                          <small>{group.color!.baseRGB.join(", ")}</small>
+                        </span>
+                      </div>
+                      <div className="block-candidates" aria-label={`${group.color!.name} 可选方块`}>
+                        {group.blocks.map((block) => (
+                          <button
+                            className={`candidate-block ${blockSelections[group.mapColorId] === block.id ? "is-selected" : ""}`}
+                            type="button"
+                            key={block.id}
+                            aria-pressed={blockSelections[group.mapColorId] === block.id}
+                            onClick={() => setBlockSelections((current) => ({
+                              ...current,
+                              [group.mapColorId]: block.id,
+                            }))}
+                          >
+                            <span className="candidate-block-swatch"
+                              style={{ backgroundColor: `rgb(${group.color!.baseRGB.join(",")})` }}
+                              aria-hidden="true" />
+                            <span>{block.name}{block.gravity ? " · 重力" : ""}</span>
+                          </button>
+                        ))}
+                        <button
+                          className={`candidate-block candidate-none ${!blockSelections[group.mapColorId] ? "is-selected" : ""}`}
+                          type="button"
+                          aria-pressed={!blockSelections[group.mapColorId]}
+                          onClick={() => setBlockSelections((current) => ({
+                            ...current,
+                            [group.mapColorId]: "",
+                          }))}
+                        >
+                          不使用
+                        </button>
+                      </div>
+                    </section>
+                  ))}
+                  {filteredBlockGroups.length === 0 && (
+                    <p className="block-search-empty">没有找到匹配的颜色或方块。</p>
+                  )}
+                </div>
+                <button className="primary-button block-picker-done" type="button"
+                  onClick={() => setShowBlockPicker(false)}>
+                  完成
                 </button>
               </div>
             ) : showAbout ? (
               <div className="disclosure-content">
                 <p>
-                  Minecraft Map Art 是玩家自制的浏览器端地图画预览工具。本项目为非官方项目，与 Mojang Studios、Microsoft
-                  及其关联公司没有任何隶属、赞助或授权关系。Minecraft 是 Mojang Studios / Microsoft 的商标；其他名称和商标归其各自所有者所有。
+                  Minecraft Map Art 是我自己做的浏览器地图画工具。自己做图时找不到顺手的，就用 AI 搓了一个，凑合用。
                 </p>
-                <h3>AI 辅助与结果边界</h3>
-                <p>
-                  本站代码主要由 AI 辅助生成，可能存在错误、遗漏或未考虑到的边界情况。本工具按“现状”（AS IS）提供，不对生成结果的准确性、可用性或游戏内成像效果作任何明示或默示担保。颜色表、版本差异和文件格式可能存在偏差；请以目标游戏版本中的实际效果为准。
-                </p>
-                <h3>存档、服务器与图片权利</h3>
-                <p>
-                  导入结构或大规模建造可能损坏存档或造成卡顿，操作前请备份存档，并先在可丢弃的测试世界中验证。部分服务器限制或禁止地图画及大规模方块放置，请自行确认服规；因违规产生的处罚由使用者承担，本站不对此负责。
-                </p>
-                <p>
-                  用户须自行确保对上传、处理、导出或分享的图片及其他内容拥有合法使用权或必要授权；因内容侵权引发的纠纷由内容提供者承担。
-                </p>
-                <h3>隐私与支持</h3>
-                <p>
-                  图片解码和处理在本地浏览器完成；应用代码不上传图片、不在服务端存储图片，也不包含访问统计或遥测。静态网站托管可能记录普通 HTTP 访问日志，具体以托管服务商政策为准。作者不承诺修复时限、持续维护或提供技术支持。
-                </p>
-                <h3>项目与数据版本</h3>
-                <p>
-                  项目版本：{packageInfo.version}。当前目标版本：Minecraft Java Edition {selectedVersion}（DataVersion {paletteData.dataVersion}）；MapColor 基础组按已查阅的历史增量范围筛选，但未逐版本提取客户端 registry，方块状态与兼容性也未在目标游戏客户端测试，不代表兼容保证。最后更新：2026-12-06。
-                </p>
-                <p>
-                  部分色彩资料参考 Minecraft Wiki，该页面标注 CC BY-NC-SA 3.0。项目根目录 MIT 不应视为自动覆盖第三方资料；分发或商业使用前请核实适用的署名、非商业和相同方式共享要求。详见 ATTRIBUTIONS.md。
-                </p>
-                <p>反馈渠道：待项目所有者填写，发布前需补充真实且可维护的联系渠道。</p>
+                <p>这是非官方工具，和 Mojang、Microsoft 没关系。图片只在浏览器本地处理，不会上传。</p>
+                <p>没在游戏里实测过，导入前记得备份，炸了别怪我。</p>
+                <p>颜色数据参考 Minecraft Wiki，兼容性待测试。</p>
+                <p>详细来源、隐私和使用说明见 GitHub 项目文档。</p>
                 <button className="primary-button" type="button" onClick={() => setShowAbout(false)}>
                   返回工具
                 </button>
@@ -1146,9 +1166,9 @@ export default function App() {
             ) : (
               <div className="disclosure-content">
                 <p>
-                  本工具主要由 AI 辅助生成，可能存在错误。当前可生成目标 Java {selectedVersion} 的候选 Litematic 和 Sponge v3 结构文件；颜色基础组按历史新增范围筛选，但方块状态、真实成像和导入兼容尚未在 Minecraft/Litematica/WorldEdit 中验证。
+                  没在游戏里实测过，导入前记得备份，炸了别怪我。
                 </p>
-                <p><strong>导入结构或大规模建造前，请先备份存档，并在测试世界中验证。</strong></p>
+                <p><strong>这是玩家自己做的非官方工具。</strong></p>
                 {disclosureError && <p className="error-message" role="alert">{disclosureError}</p>}
                 <div className="disclosure-actions">
                   <button className="primary-button" type="button" onClick={rememberAndCloseDisclosure}>
@@ -1162,7 +1182,7 @@ export default function App() {
                     暂时关闭（下次仍提醒）
                   </button>
                   <button className="small-button" type="button" onClick={() => setShowAbout(true)}>
-                    查看完整关于与免责声明
+                    关于
                   </button>
                 </div>
               </div>
