@@ -1,0 +1,3066 @@
+{
+  "version": "1.21.5",
+  "edition": "java",
+  "dataVersion": 4325,
+  "compatibilityStatus": "community-data-reviewed-not-game-tested",
+  "shadeMultipliers": [
+    180,
+    220,
+    255,
+    135
+  ],
+  "baseColors": [
+    {
+      "id": 1,
+      "name": "草绿",
+      "nameEn": "Grass",
+      "baseRGB": [
+        127,
+        178,
+        56
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 4,
+          "rgb": [
+            89,
+            125,
+            39
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 5,
+          "rgb": [
+            109,
+            153,
+            48
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 6,
+          "rgb": [
+            127,
+            178,
+            56
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 7,
+          "rgb": [
+            67,
+            94,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "沙色",
+      "nameEn": "Sand",
+      "baseRGB": [
+        247,
+        233,
+        163
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 8,
+          "rgb": [
+            174,
+            164,
+            115
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 9,
+          "rgb": [
+            213,
+            201,
+            140
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 10,
+          "rgb": [
+            247,
+            233,
+            163
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 11,
+          "rgb": [
+            130,
+            123,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "羊毛灰",
+      "nameEn": "Wool",
+      "baseRGB": [
+        199,
+        199,
+        199
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 12,
+          "rgb": [
+            140,
+            140,
+            140
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 13,
+          "rgb": [
+            171,
+            171,
+            171
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 14,
+          "rgb": [
+            199,
+            199,
+            199
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 15,
+          "rgb": [
+            105,
+            105,
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "火红",
+      "nameEn": "Fire",
+      "baseRGB": [
+        255,
+        0,
+        0
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 16,
+          "rgb": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 17,
+          "rgb": [
+            220,
+            0,
+            0
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 18,
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 19,
+          "rgb": [
+            135,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "冰蓝",
+      "nameEn": "Ice",
+      "baseRGB": [
+        160,
+        160,
+        255
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 20,
+          "rgb": [
+            112,
+            112,
+            180
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 21,
+          "rgb": [
+            138,
+            138,
+            220
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 22,
+          "rgb": [
+            160,
+            160,
+            255
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 23,
+          "rgb": [
+            84,
+            84,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "金属灰",
+      "nameEn": "Metal",
+      "baseRGB": [
+        167,
+        167,
+        167
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 24,
+          "rgb": [
+            117,
+            117,
+            117
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 25,
+          "rgb": [
+            144,
+            144,
+            144
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 26,
+          "rgb": [
+            167,
+            167,
+            167
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 27,
+          "rgb": [
+            88,
+            88,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "植物绿",
+      "nameEn": "Plant",
+      "baseRGB": [
+        0,
+        124,
+        0
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 28,
+          "rgb": [
+            0,
+            87,
+            0
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 29,
+          "rgb": [
+            0,
+            106,
+            0
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 30,
+          "rgb": [
+            0,
+            124,
+            0
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 31,
+          "rgb": [
+            0,
+            65,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "雪白",
+      "nameEn": "Snow",
+      "baseRGB": [
+        255,
+        255,
+        255
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 32,
+          "rgb": [
+            180,
+            180,
+            180
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 33,
+          "rgb": [
+            220,
+            220,
+            220
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 34,
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 35,
+          "rgb": [
+            135,
+            135,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "黏土灰蓝",
+      "nameEn": "Clay",
+      "baseRGB": [
+        164,
+        168,
+        184
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 36,
+          "rgb": [
+            115,
+            118,
+            129
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 37,
+          "rgb": [
+            141,
+            144,
+            158
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 38,
+          "rgb": [
+            164,
+            168,
+            184
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 39,
+          "rgb": [
+            86,
+            88,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "泥土棕",
+      "nameEn": "Dirt",
+      "baseRGB": [
+        151,
+        109,
+        77
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 40,
+          "rgb": [
+            106,
+            76,
+            54
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 41,
+          "rgb": [
+            130,
+            94,
+            66
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 42,
+          "rgb": [
+            151,
+            109,
+            77
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 43,
+          "rgb": [
+            79,
+            57,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "石头灰",
+      "nameEn": "Stone",
+      "baseRGB": [
+        112,
+        112,
+        112
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 44,
+          "rgb": [
+            79,
+            79,
+            79
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 45,
+          "rgb": [
+            96,
+            96,
+            96
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 46,
+          "rgb": [
+            112,
+            112,
+            112
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 47,
+          "rgb": [
+            59,
+            59,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "水蓝",
+      "nameEn": "Water",
+      "baseRGB": [
+        64,
+        64,
+        255
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 48,
+          "rgb": [
+            45,
+            45,
+            180
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 49,
+          "rgb": [
+            55,
+            55,
+            220
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 50,
+          "rgb": [
+            64,
+            64,
+            255
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 51,
+          "rgb": [
+            33,
+            33,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "木棕",
+      "nameEn": "Wood",
+      "baseRGB": [
+        143,
+        119,
+        72
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 52,
+          "rgb": [
+            100,
+            84,
+            50
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 53,
+          "rgb": [
+            123,
+            102,
+            62
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 54,
+          "rgb": [
+            143,
+            119,
+            72
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 55,
+          "rgb": [
+            75,
+            63,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "石英白",
+      "nameEn": "Quartz",
+      "baseRGB": [
+        255,
+        252,
+        245
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 56,
+          "rgb": [
+            180,
+            177,
+            172
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 57,
+          "rgb": [
+            220,
+            217,
+            211
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 58,
+          "rgb": [
+            255,
+            252,
+            245
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 59,
+          "rgb": [
+            135,
+            133,
+            129
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "橙色",
+      "nameEn": "Orange",
+      "baseRGB": [
+        216,
+        127,
+        51
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 60,
+          "rgb": [
+            152,
+            89,
+            36
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 61,
+          "rgb": [
+            186,
+            109,
+            44
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 62,
+          "rgb": [
+            216,
+            127,
+            51
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 63,
+          "rgb": [
+            114,
+            67,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "品红",
+      "nameEn": "Magenta",
+      "baseRGB": [
+        178,
+        76,
+        216
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 64,
+          "rgb": [
+            125,
+            53,
+            152
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 65,
+          "rgb": [
+            153,
+            65,
+            186
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 66,
+          "rgb": [
+            178,
+            76,
+            216
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 67,
+          "rgb": [
+            94,
+            40,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "淡蓝",
+      "nameEn": "Light Blue",
+      "baseRGB": [
+        102,
+        153,
+        216
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 68,
+          "rgb": [
+            72,
+            108,
+            152
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 69,
+          "rgb": [
+            88,
+            132,
+            186
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 70,
+          "rgb": [
+            102,
+            153,
+            216
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 71,
+          "rgb": [
+            54,
+            81,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "黄色",
+      "nameEn": "Yellow",
+      "baseRGB": [
+        229,
+        229,
+        51
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 72,
+          "rgb": [
+            161,
+            161,
+            36
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 73,
+          "rgb": [
+            197,
+            197,
+            44
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 74,
+          "rgb": [
+            229,
+            229,
+            51
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 75,
+          "rgb": [
+            121,
+            121,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "淡绿",
+      "nameEn": "Light Green",
+      "baseRGB": [
+        127,
+        204,
+        25
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 76,
+          "rgb": [
+            89,
+            144,
+            17
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 77,
+          "rgb": [
+            109,
+            176,
+            21
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 78,
+          "rgb": [
+            127,
+            204,
+            25
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 79,
+          "rgb": [
+            67,
+            108,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "粉红",
+      "nameEn": "Pink",
+      "baseRGB": [
+        242,
+        127,
+        165
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 80,
+          "rgb": [
+            170,
+            89,
+            116
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 81,
+          "rgb": [
+            208,
+            109,
+            142
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 82,
+          "rgb": [
+            242,
+            127,
+            165
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 83,
+          "rgb": [
+            128,
+            67,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "灰色",
+      "nameEn": "Gray",
+      "baseRGB": [
+        76,
+        76,
+        76
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 84,
+          "rgb": [
+            53,
+            53,
+            53
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 85,
+          "rgb": [
+            65,
+            65,
+            65
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 86,
+          "rgb": [
+            76,
+            76,
+            76
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 87,
+          "rgb": [
+            40,
+            40,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "浅灰",
+      "nameEn": "Light Gray",
+      "baseRGB": [
+        153,
+        153,
+        153
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 88,
+          "rgb": [
+            108,
+            108,
+            108
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 89,
+          "rgb": [
+            132,
+            132,
+            132
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 90,
+          "rgb": [
+            153,
+            153,
+            153
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 91,
+          "rgb": [
+            81,
+            81,
+            81
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "青色",
+      "nameEn": "Cyan",
+      "baseRGB": [
+        76,
+        127,
+        153
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 92,
+          "rgb": [
+            53,
+            89,
+            108
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 93,
+          "rgb": [
+            65,
+            109,
+            132
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 94,
+          "rgb": [
+            76,
+            127,
+            153
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 95,
+          "rgb": [
+            40,
+            67,
+            81
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "紫色",
+      "nameEn": "Purple",
+      "baseRGB": [
+        127,
+        63,
+        178
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 96,
+          "rgb": [
+            89,
+            44,
+            125
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 97,
+          "rgb": [
+            109,
+            54,
+            153
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 98,
+          "rgb": [
+            127,
+            63,
+            178
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 99,
+          "rgb": [
+            67,
+            33,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "蓝色",
+      "nameEn": "Blue",
+      "baseRGB": [
+        51,
+        76,
+        178
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 100,
+          "rgb": [
+            36,
+            53,
+            125
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 101,
+          "rgb": [
+            44,
+            65,
+            153
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 102,
+          "rgb": [
+            51,
+            76,
+            178
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 103,
+          "rgb": [
+            27,
+            40,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "棕色",
+      "nameEn": "Brown",
+      "baseRGB": [
+        102,
+        76,
+        51
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 104,
+          "rgb": [
+            72,
+            53,
+            36
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 105,
+          "rgb": [
+            88,
+            65,
+            44
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 106,
+          "rgb": [
+            102,
+            76,
+            51
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 107,
+          "rgb": [
+            54,
+            40,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "绿色",
+      "nameEn": "Green",
+      "baseRGB": [
+        102,
+        127,
+        51
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 108,
+          "rgb": [
+            72,
+            89,
+            36
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 109,
+          "rgb": [
+            88,
+            109,
+            44
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 110,
+          "rgb": [
+            102,
+            127,
+            51
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 111,
+          "rgb": [
+            54,
+            67,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "红色",
+      "nameEn": "Red",
+      "baseRGB": [
+        153,
+        51,
+        51
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 112,
+          "rgb": [
+            108,
+            36,
+            36
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 113,
+          "rgb": [
+            132,
+            44,
+            44
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 114,
+          "rgb": [
+            153,
+            51,
+            51
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 115,
+          "rgb": [
+            81,
+            27,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "黑色",
+      "nameEn": "Black",
+      "baseRGB": [
+        25,
+        25,
+        25
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 116,
+          "rgb": [
+            17,
+            17,
+            17
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 117,
+          "rgb": [
+            21,
+            21,
+            21
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 118,
+          "rgb": [
+            25,
+            25,
+            25
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 119,
+          "rgb": [
+            13,
+            13,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "金色",
+      "nameEn": "Gold",
+      "baseRGB": [
+        250,
+        238,
+        77
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 120,
+          "rgb": [
+            176,
+            168,
+            54
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 121,
+          "rgb": [
+            215,
+            205,
+            66
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 122,
+          "rgb": [
+            250,
+            238,
+            77
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 123,
+          "rgb": [
+            132,
+            126,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "钻石青",
+      "nameEn": "Diamond",
+      "baseRGB": [
+        92,
+        219,
+        213
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 124,
+          "rgb": [
+            64,
+            154,
+            150
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 125,
+          "rgb": [
+            79,
+            188,
+            183
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 126,
+          "rgb": [
+            92,
+            219,
+            213
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 127,
+          "rgb": [
+            48,
+            115,
+            112
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "青金石蓝",
+      "nameEn": "Lapis",
+      "baseRGB": [
+        74,
+        128,
+        255
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 128,
+          "rgb": [
+            52,
+            90,
+            180
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 129,
+          "rgb": [
+            63,
+            110,
+            220
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 130,
+          "rgb": [
+            74,
+            128,
+            255
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 131,
+          "rgb": [
+            39,
+            67,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "绿宝石绿",
+      "nameEn": "Emerald",
+      "baseRGB": [
+        0,
+        217,
+        58
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 132,
+          "rgb": [
+            0,
+            153,
+            40
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 133,
+          "rgb": [
+            0,
+            187,
+            50
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 134,
+          "rgb": [
+            0,
+            217,
+            58
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 135,
+          "rgb": [
+            0,
+            114,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "灰化土棕",
+      "nameEn": "Podzol",
+      "baseRGB": [
+        129,
+        86,
+        49
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 136,
+          "rgb": [
+            91,
+            60,
+            34
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 137,
+          "rgb": [
+            111,
+            74,
+            42
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 138,
+          "rgb": [
+            129,
+            86,
+            49
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 139,
+          "rgb": [
+            68,
+            45,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "下界红",
+      "nameEn": "Nether",
+      "baseRGB": [
+        112,
+        2,
+        0
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 140,
+          "rgb": [
+            79,
+            1,
+            0
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 141,
+          "rgb": [
+            96,
+            1,
+            0
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 142,
+          "rgb": [
+            112,
+            2,
+            0
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 143,
+          "rgb": [
+            59,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "白陶瓦",
+      "nameEn": "White Terracotta",
+      "baseRGB": [
+        209,
+        177,
+        161
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 144,
+          "rgb": [
+            147,
+            124,
+            113
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 145,
+          "rgb": [
+            180,
+            152,
+            138
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 146,
+          "rgb": [
+            209,
+            177,
+            161
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 147,
+          "rgb": [
+            110,
+            93,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "橙陶瓦",
+      "nameEn": "Orange Terracotta",
+      "baseRGB": [
+        159,
+        82,
+        36
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 148,
+          "rgb": [
+            112,
+            57,
+            25
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 149,
+          "rgb": [
+            137,
+            70,
+            31
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 150,
+          "rgb": [
+            159,
+            82,
+            36
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 151,
+          "rgb": [
+            84,
+            43,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "品红陶瓦",
+      "nameEn": "Magenta Terracotta",
+      "baseRGB": [
+        149,
+        87,
+        108
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 152,
+          "rgb": [
+            105,
+            61,
+            76
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 153,
+          "rgb": [
+            128,
+            75,
+            93
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 154,
+          "rgb": [
+            149,
+            87,
+            108
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 155,
+          "rgb": [
+            78,
+            46,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "淡蓝陶瓦",
+      "nameEn": "Light Blue Terracotta",
+      "baseRGB": [
+        112,
+        108,
+        138
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 156,
+          "rgb": [
+            79,
+            76,
+            97
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 157,
+          "rgb": [
+            96,
+            93,
+            119
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 158,
+          "rgb": [
+            112,
+            108,
+            138
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 159,
+          "rgb": [
+            59,
+            57,
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "黄陶瓦",
+      "nameEn": "Yellow Terracotta",
+      "baseRGB": [
+        186,
+        133,
+        36
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 160,
+          "rgb": [
+            131,
+            93,
+            25
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 161,
+          "rgb": [
+            160,
+            114,
+            31
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 162,
+          "rgb": [
+            186,
+            133,
+            36
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 163,
+          "rgb": [
+            98,
+            70,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "淡绿陶瓦",
+      "nameEn": "Light Green Terracotta",
+      "baseRGB": [
+        103,
+        117,
+        53
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 164,
+          "rgb": [
+            72,
+            82,
+            37
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 165,
+          "rgb": [
+            88,
+            100,
+            45
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 166,
+          "rgb": [
+            103,
+            117,
+            53
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 167,
+          "rgb": [
+            54,
+            61,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "粉红陶瓦",
+      "nameEn": "Pink Terracotta",
+      "baseRGB": [
+        160,
+        77,
+        78
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 168,
+          "rgb": [
+            112,
+            54,
+            55
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 169,
+          "rgb": [
+            138,
+            66,
+            67
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 170,
+          "rgb": [
+            160,
+            77,
+            78
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 171,
+          "rgb": [
+            84,
+            40,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "灰陶瓦",
+      "nameEn": "Gray Terracotta",
+      "baseRGB": [
+        57,
+        41,
+        35
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 172,
+          "rgb": [
+            40,
+            28,
+            24
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 173,
+          "rgb": [
+            49,
+            35,
+            30
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 174,
+          "rgb": [
+            57,
+            41,
+            35
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 175,
+          "rgb": [
+            30,
+            21,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "浅灰陶瓦",
+      "nameEn": "Light Gray Terracotta",
+      "baseRGB": [
+        135,
+        107,
+        98
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 176,
+          "rgb": [
+            95,
+            75,
+            69
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 177,
+          "rgb": [
+            116,
+            92,
+            84
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 178,
+          "rgb": [
+            135,
+            107,
+            98
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 179,
+          "rgb": [
+            71,
+            56,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "青陶瓦",
+      "nameEn": "Cyan Terracotta",
+      "baseRGB": [
+        87,
+        92,
+        92
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 180,
+          "rgb": [
+            61,
+            64,
+            64
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 181,
+          "rgb": [
+            75,
+            79,
+            79
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 182,
+          "rgb": [
+            87,
+            92,
+            92
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 183,
+          "rgb": [
+            46,
+            48,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "紫陶瓦",
+      "nameEn": "Purple Terracotta",
+      "baseRGB": [
+        122,
+        73,
+        88
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 184,
+          "rgb": [
+            86,
+            51,
+            62
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 185,
+          "rgb": [
+            105,
+            62,
+            75
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 186,
+          "rgb": [
+            122,
+            73,
+            88
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 187,
+          "rgb": [
+            64,
+            38,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "蓝陶瓦",
+      "nameEn": "Blue Terracotta",
+      "baseRGB": [
+        76,
+        62,
+        92
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 188,
+          "rgb": [
+            53,
+            43,
+            64
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 189,
+          "rgb": [
+            65,
+            53,
+            79
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 190,
+          "rgb": [
+            76,
+            62,
+            92
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 191,
+          "rgb": [
+            40,
+            32,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "棕陶瓦",
+      "nameEn": "Brown Terracotta",
+      "baseRGB": [
+        76,
+        50,
+        35
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 192,
+          "rgb": [
+            53,
+            35,
+            24
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 193,
+          "rgb": [
+            65,
+            43,
+            30
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 194,
+          "rgb": [
+            76,
+            50,
+            35
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 195,
+          "rgb": [
+            40,
+            26,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "绿陶瓦",
+      "nameEn": "Green Terracotta",
+      "baseRGB": [
+        76,
+        82,
+        42
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 196,
+          "rgb": [
+            53,
+            57,
+            29
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 197,
+          "rgb": [
+            65,
+            70,
+            36
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 198,
+          "rgb": [
+            76,
+            82,
+            42
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 199,
+          "rgb": [
+            40,
+            43,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "红陶瓦",
+      "nameEn": "Red Terracotta",
+      "baseRGB": [
+        142,
+        60,
+        46
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 200,
+          "rgb": [
+            100,
+            42,
+            32
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 201,
+          "rgb": [
+            122,
+            51,
+            39
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 202,
+          "rgb": [
+            142,
+            60,
+            46
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 203,
+          "rgb": [
+            75,
+            31,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "黑陶瓦",
+      "nameEn": "Black Terracotta",
+      "baseRGB": [
+        37,
+        22,
+        16
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 204,
+          "rgb": [
+            26,
+            15,
+            11
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 205,
+          "rgb": [
+            31,
+            18,
+            13
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 206,
+          "rgb": [
+            37,
+            22,
+            16
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 207,
+          "rgb": [
+            19,
+            11,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "绯红菌岩",
+      "nameEn": "Crimson Nylium",
+      "baseRGB": [
+        189,
+        48,
+        49
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 208,
+          "rgb": [
+            133,
+            33,
+            34
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 209,
+          "rgb": [
+            163,
+            41,
+            42
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 210,
+          "rgb": [
+            189,
+            48,
+            49
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 211,
+          "rgb": [
+            100,
+            25,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "绯红菌柄",
+      "nameEn": "Crimson Stem",
+      "baseRGB": [
+        148,
+        63,
+        97
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 212,
+          "rgb": [
+            104,
+            44,
+            68
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 213,
+          "rgb": [
+            127,
+            54,
+            83
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 214,
+          "rgb": [
+            148,
+            63,
+            97
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 215,
+          "rgb": [
+            78,
+            33,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "绯红菌核",
+      "nameEn": "Crimson Hyphae",
+      "baseRGB": [
+        92,
+        25,
+        29
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 216,
+          "rgb": [
+            64,
+            17,
+            20
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 217,
+          "rgb": [
+            79,
+            21,
+            25
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 218,
+          "rgb": [
+            92,
+            25,
+            29
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 219,
+          "rgb": [
+            48,
+            13,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "诡异菌岩",
+      "nameEn": "Warped Nylium",
+      "baseRGB": [
+        22,
+        126,
+        134
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 220,
+          "rgb": [
+            15,
+            88,
+            94
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 221,
+          "rgb": [
+            18,
+            108,
+            115
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 222,
+          "rgb": [
+            22,
+            126,
+            134
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 223,
+          "rgb": [
+            11,
+            66,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "诡异菌柄",
+      "nameEn": "Warped Stem",
+      "baseRGB": [
+        58,
+        142,
+        140
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 224,
+          "rgb": [
+            40,
+            100,
+            98
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 225,
+          "rgb": [
+            50,
+            122,
+            120
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 226,
+          "rgb": [
+            58,
+            142,
+            140
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 227,
+          "rgb": [
+            30,
+            75,
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "诡异菌核",
+      "nameEn": "Warped Hyphae",
+      "baseRGB": [
+        86,
+        44,
+        62
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 228,
+          "rgb": [
+            60,
+            31,
+            43
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 229,
+          "rgb": [
+            74,
+            37,
+            53
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 230,
+          "rgb": [
+            86,
+            44,
+            62
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 231,
+          "rgb": [
+            45,
+            23,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "诡异疣块",
+      "nameEn": "Warped Wart Block",
+      "baseRGB": [
+        20,
+        180,
+        133
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 232,
+          "rgb": [
+            14,
+            127,
+            93
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 233,
+          "rgb": [
+            17,
+            155,
+            114
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 234,
+          "rgb": [
+            20,
+            180,
+            133
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 235,
+          "rgb": [
+            10,
+            95,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "深板岩灰",
+      "nameEn": "Deepslate",
+      "baseRGB": [
+        100,
+        100,
+        100
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 236,
+          "rgb": [
+            70,
+            70,
+            70
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 237,
+          "rgb": [
+            86,
+            86,
+            86
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 238,
+          "rgb": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 239,
+          "rgb": [
+            52,
+            52,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "粗铁色",
+      "nameEn": "Raw Iron",
+      "baseRGB": [
+        216,
+        175,
+        147
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 240,
+          "rgb": [
+            152,
+            123,
+            103
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 241,
+          "rgb": [
+            186,
+            150,
+            126
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 242,
+          "rgb": [
+            216,
+            175,
+            147
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 243,
+          "rgb": [
+            114,
+            92,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "发光地衣绿",
+      "nameEn": "Glow Lichen",
+      "baseRGB": [
+        127,
+        167,
+        150
+      ],
+      "shades": [
+        {
+          "shade": 0,
+          "mapColorId": 244,
+          "rgb": [
+            89,
+            117,
+            105
+          ]
+        },
+        {
+          "shade": 1,
+          "mapColorId": 245,
+          "rgb": [
+            109,
+            144,
+            129
+          ]
+        },
+        {
+          "shade": 2,
+          "mapColorId": 246,
+          "rgb": [
+            127,
+            167,
+            150
+          ]
+        },
+        {
+          "shade": 3,
+          "mapColorId": 247,
+          "rgb": [
+            67,
+            88,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    { "id": "minecraft:slime_block", "name": "黏液块", "mapColorId": 1, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:sandstone", "name": "砂岩", "mapColorId": 2, "category": "stone", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:mushroom_stem", "name": "蘑菇柄", "mapColorId": 3, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:redstone_block", "name": "红石块", "mapColorId": 4, "category": "metal", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:packed_ice", "name": "浮冰", "mapColorId": 5, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:iron_block", "name": "铁块", "mapColorId": 6, "category": "metal", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:white_concrete", "name": "白色混凝土", "mapColorId": 8, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:white_wool", "name": "白色羊毛", "mapColorId": 8, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:clay", "name": "黏土块", "mapColorId": 9, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:coarse_dirt", "name": "砂土", "mapColorId": 10, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:stone", "name": "石头", "mapColorId": 11, "category": "stone", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:oak_planks", "name": "橡木木板", "mapColorId": 13, "category": "wood", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:quartz_block", "name": "石英块", "mapColorId": 14, "category": "stone", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:orange_concrete", "name": "橙色混凝土", "mapColorId": 15, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:orange_wool", "name": "橙色羊毛", "mapColorId": 15, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:magenta_concrete", "name": "品红色混凝土", "mapColorId": 16, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:magenta_wool", "name": "品红色羊毛", "mapColorId": 16, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_blue_concrete", "name": "淡蓝色混凝土", "mapColorId": 17, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_blue_wool", "name": "淡蓝色羊毛", "mapColorId": 17, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:yellow_concrete", "name": "黄色混凝土", "mapColorId": 18, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:yellow_wool", "name": "黄色羊毛", "mapColorId": 18, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:lime_concrete", "name": "黄绿色混凝土", "mapColorId": 19, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:lime_wool", "name": "黄绿色羊毛", "mapColorId": 19, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:pink_concrete", "name": "粉红色混凝土", "mapColorId": 20, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:pink_wool", "name": "粉红色羊毛", "mapColorId": 20, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gray_concrete", "name": "灰色混凝土", "mapColorId": 21, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gray_wool", "name": "灰色羊毛", "mapColorId": 21, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_gray_concrete", "name": "淡灰色混凝土", "mapColorId": 22, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_gray_wool", "name": "淡灰色羊毛", "mapColorId": 22, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:cyan_concrete", "name": "青色混凝土", "mapColorId": 23, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:cyan_wool", "name": "青色羊毛", "mapColorId": 23, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:purple_concrete", "name": "紫色混凝土", "mapColorId": 24, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:purple_wool", "name": "紫色羊毛", "mapColorId": 24, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:blue_concrete", "name": "蓝色混凝土", "mapColorId": 25, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:blue_wool", "name": "蓝色羊毛", "mapColorId": 25, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:brown_concrete", "name": "棕色混凝土", "mapColorId": 26, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:brown_wool", "name": "棕色羊毛", "mapColorId": 26, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:green_concrete", "name": "绿色混凝土", "mapColorId": 27, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:green_wool", "name": "绿色羊毛", "mapColorId": 27, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:red_concrete", "name": "红色混凝土", "mapColorId": 28, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:red_wool", "name": "红色羊毛", "mapColorId": 28, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:black_concrete", "name": "黑色混凝土", "mapColorId": 29, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:black_wool", "name": "黑色羊毛", "mapColorId": 29, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gold_block", "name": "金块", "mapColorId": 30, "category": "metal", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:diamond_block", "name": "钻石块", "mapColorId": 31, "category": "gem", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:lapis_block", "name": "青金石块", "mapColorId": 32, "category": "gem", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:emerald_block", "name": "绿宝石块", "mapColorId": 33, "category": "gem", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:podzol", "name": "灰化土", "mapColorId": 34, "category": "natural", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:netherrack", "name": "下界岩", "mapColorId": 35, "category": "stone", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:white_terracotta", "name": "白色陶瓦", "mapColorId": 36, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:orange_terracotta", "name": "橙色陶瓦", "mapColorId": 37, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:magenta_terracotta", "name": "品红色陶瓦", "mapColorId": 38, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_blue_terracotta", "name": "淡蓝色陶瓦", "mapColorId": 39, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:yellow_terracotta", "name": "黄色陶瓦", "mapColorId": 40, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:lime_terracotta", "name": "黄绿色陶瓦", "mapColorId": 41, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:pink_terracotta", "name": "粉红色陶瓦", "mapColorId": 42, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gray_terracotta", "name": "灰色陶瓦", "mapColorId": 43, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_gray_terracotta", "name": "淡灰色陶瓦", "mapColorId": 44, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:cyan_terracotta", "name": "青色陶瓦", "mapColorId": 45, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:purple_terracotta", "name": "紫色陶瓦", "mapColorId": 46, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:blue_terracotta", "name": "蓝色陶瓦", "mapColorId": 47, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:brown_terracotta", "name": "棕色陶瓦", "mapColorId": 48, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:green_terracotta", "name": "绿色陶瓦", "mapColorId": 49, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:red_terracotta", "name": "红色陶瓦", "mapColorId": 50, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:black_terracotta", "name": "黑色陶瓦", "mapColorId": 51, "category": "colored", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:crimson_nylium", "name": "绯红菌岩", "mapColorId": 52, "category": "nether", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:crimson_planks", "name": "绯红木板", "mapColorId": 53, "category": "wood", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:crimson_hyphae", "name": "绯红菌核", "mapColorId": 54, "category": "wood", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:warped_nylium", "name": "诡异菌岩", "mapColorId": 55, "category": "nether", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:warped_planks", "name": "诡异木板", "mapColorId": 56, "category": "wood", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:warped_hyphae", "name": "诡异菌核", "mapColorId": 57, "category": "wood", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:warped_wart_block", "name": "诡异疣块", "mapColorId": 58, "category": "nether", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:deepslate", "name": "深板岩", "mapColorId": 59, "category": "stone", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:raw_iron_block", "name": "粗铁块", "mapColorId": 60, "category": "metal", "requiresSupport": false, "gravity": false, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:sand", "name": "沙子（重力）", "mapColorId": 2, "category": "natural", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gravel", "name": "砂砾（重力）", "mapColorId": 11, "category": "natural", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:white_concrete_powder", "name": "白色混凝土粉末（重力）", "mapColorId": 8, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:orange_concrete_powder", "name": "橙色混凝土粉末（重力）", "mapColorId": 15, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:magenta_concrete_powder", "name": "品红色混凝土粉末（重力）", "mapColorId": 16, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_blue_concrete_powder", "name": "淡蓝色混凝土粉末（重力）", "mapColorId": 17, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:yellow_concrete_powder", "name": "黄色混凝土粉末（重力）", "mapColorId": 18, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:lime_concrete_powder", "name": "黄绿色混凝土粉末（重力）", "mapColorId": 19, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:pink_concrete_powder", "name": "粉红色混凝土粉末（重力）", "mapColorId": 20, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:gray_concrete_powder", "name": "灰色混凝土粉末（重力）", "mapColorId": 21, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:light_gray_concrete_powder", "name": "淡灰色混凝土粉末（重力）", "mapColorId": 22, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:cyan_concrete_powder", "name": "青色混凝土粉末（重力）", "mapColorId": 23, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:purple_concrete_powder", "name": "紫色混凝土粉末（重力）", "mapColorId": 24, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:blue_concrete_powder", "name": "蓝色混凝土粉末（重力）", "mapColorId": 25, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:brown_concrete_powder", "name": "棕色混凝土粉末（重力）", "mapColorId": 26, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:green_concrete_powder", "name": "绿色混凝土粉末（重力）", "mapColorId": 27, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:red_concrete_powder", "name": "红色混凝土粉末（重力）", "mapColorId": 28, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" },
+    { "id": "minecraft:black_concrete_powder", "name": "黑色混凝土粉末（重力）", "mapColorId": 29, "category": "colored", "requiresSupport": false, "gravity": true, "transparent": false, "survivalAvailability": "unknown" }
+  ],
+  "_sources": [
+    {
+      "url": "https://minecraft.wiki/w/Map_item_format",
+      "checkedAt": "2026-12-05",
+      "applicableVersion": "Java Edition 1.21.5; the page identifies its color table as checked for 1.21.5",
+      "verificationMethod": "Compared base-color IDs, RGB values, and representative full-cube block candidates against the page's base-color entries; shade RGB is derived using its documented multipliers and floor rounding. Biome-tinted/liquid/decorative colors are excluded from the buildable palette.",
+      "note": "Community reference data only. Base colors are used for selectable candidate blocks; variants and generated structures require in-game verification. Wiki terms and table compilation reuse are not presumed licensed for commercial reuse."
+    },
+    {
+      "url": "https://minecraft.wiki/w/Data_version",
+      "checkedAt": "2026-12-06",
+      "applicableVersion": "Java Edition 1.21.5",
+      "verificationMethod": "Checked the DataVersion table entries used by the target-version selector.",
+      "note": "DataVersion is distinct from this tool's schema version and structure-format versions; it does not prove palette compatibility."
+    },
+    {
+      "url": "https://minecraft.wiki/w/Gravity; https://minecraft.wiki/w/Sand; https://minecraft.wiki/w/Gravel; https://minecraft.wiki/w/Concrete_Powder",
+      "checkedAt": "2026-12-06",
+      "applicableVersion": "Vanilla Java candidate blocks; version-specific registry behavior not checked",
+      "verificationMethod": "Read public block reference pages to identify sand, gravel and concrete powder as gravity-block candidates.",
+      "note": "Their map-color group assignment is based on the corresponding sand, stone and colored concrete candidates in the 1.21.5 table; exact target-version MapColor and falling behavior remain to be tested in-game."
+    },
+    {
+      "url": "https://minecraft.wiki/w/Java_Edition_1.21.5",
+      "checkedAt": "2026-12-05",
+      "applicableVersion": "Java Edition 1.21.5",
+      "verificationMethod": "Cross-checked release identity and DataVersion against the version page.",
+      "note": "Rolling reference page; the Minecraft client is the final compatibility check."
+    }
+  ]
+}
